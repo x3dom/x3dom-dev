@@ -1,8 +1,8 @@
 /** 
  * X3DOM 1.8.4-dev
- * Build : 7527
- * Revision: a1e12d27c555801f5bc18523919da79d0162816a
- * Date: Thu Oct 15 16:51:46 2026 -0400
+ * Build : 7528
+ * Revision: 87d08176f41c99b1f6400a709a26e17079e35560
+ * Date: Sun Nov 29 17:27:00 2026 -0500
  */
 /**
  * X3DOM JavaScript Library
@@ -29,9 +29,9 @@ var x3dom = {
 
 x3dom.about = {
     version  : "1.8.4-dev",
-    build    : "7527",
-    revision : "a1e12d27c555801f5bc18523919da79d0162816a",
-    date     : "Thu Oct 15 16:51:46 2026 -0400"
+    build    : "7528",
+    revision : "87d08176f41c99b1f6400a709a26e17079e35560",
+    date     : "Sun Nov 29 17:27:00 2026 -0500"
 };
 
 /**
